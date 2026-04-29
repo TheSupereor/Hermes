@@ -1,5 +1,6 @@
-import { MessageEntity } from "src/core/domain/message.entity";
-import { ICommunicationProvider } from "src/core/ports/communication-provider.port";
+import { MessageEntity } from "../../core/domain/message.entity";
+import { ICommunicationProvider } from "../../core/ports/communication-provider.port";
+
 
 export class SendMessageUseCase {
 	private readonly providersMap: Map<string, ICommunicationProvider>;
